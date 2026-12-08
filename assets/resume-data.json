@@ -1,0 +1,73 @@
+{
+  "name": "Deepan A",
+  "title": "MERN Full Stack Developer & ECE Student",
+  "contact": {
+    "email": "deepandeepan52594@gmail.com",
+    "linkedin": "https://linkedin.com/in/deepan-a-634022331",
+    "github": "https://github.com/DeepanGit6",
+    "status": "Available for Opportunities"
+  },
+  "summary": "Electronics and Communication Engineering student at the intersection of Hardware Logic and Modern Web Architectures. Focused on building high-performance, responsive full-stack applications with the MERN ecosystem, clean architecture, and 14ms low-latency backend systems.",
+  "education": [
+    {
+      "institution": "Anna University Affiliated Engineering College",
+      "degree": "B.E. in Electronics and Communication Engineering",
+      "period": "2023 - Present (In Progress)",
+      "highlights": "Combining communication hardware models, signals processing, and digital logic gate systems with scalable modern web software architectures."
+    }
+  ],
+  "skills": {
+    "programmingLanguages": ["Java (Core OOP)", "JavaScript (ES6+)"],
+    "frontend": ["React.js", "HTML5", "CSS3", "Responsive UI", "State Management"],
+    "backend": ["Node.js", "Express.js", "REST APIs", "JWT (JSON Web Tokens)", "WebSockets"],
+    "databases": ["MongoDB", "Mongoose ODM", "SQL / Relational Schema"],
+    "developerTools": ["Git", "GitHub", "Postman", "VS Code", "npm"]
+  },
+  "featuredProjects": [
+    {
+      "title": "CuraQueue — Real-Time Queue Management System",
+      "role": "Lead Full Stack Developer",
+      "stack": ["React.js", "Node.js", "Express.js", "MongoDB", "Mongoose", "WebSockets", "CSS3"],
+      "description": "Architected a real-time hospital and clinic waiting line optimization platform that eliminates physical queue friction. Incorporates instantaneous WebSockets room syncing, patient ETA calculators, and SMS/Email notification alerts.",
+      "metrics": {
+        "baselineQueue": "14 Patients",
+        "avgWaitTime": "18 mins",
+        "latency": "14ms",
+        "uptime": "99.98%"
+      },
+      "liveDemo": true,
+      "github": "https://github.com/DeepanGit6"
+    },
+    {
+      "title": "Resume Project — AI-Powered ATS Resume Builder & Analyzer",
+      "role": "Full Stack Developer",
+      "stack": ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "Tailwind CSS"],
+      "description": "Engineered an intelligent resume optimization platform that parses recruiter job descriptions against candidate profiles, scores ATS compatibility in real time, and renders pixel-perfect printable and JSON resume exports.",
+      "liveDemo": true,
+      "github": "https://github.com/DeepanGit6"
+    },
+    {
+      "title": "Student Track / Student Task Management Dashboard",
+      "role": "Backend & System Architect",
+      "stack": ["Java", "SQL Server / MySQL", "React.js", "HTML5", "CSS3", "REST APIs"],
+      "description": "Constructed an academic analytics and student assignment management system with granular database relational models, student grade progression charts, and integrated submission pipelines.",
+      "cohortAvg": "88.4%",
+      "liveDemo": true,
+      "github": "https://github.com/DeepanGit6"
+    },
+    {
+      "title": "AI Conversational Companion",
+      "role": "Full Stack Developer",
+      "stack": ["React.js", "Node.js", "Express.js", "OpenAI API", "CSS3"],
+      "description": "Lightweight conversational agent featuring natural language intent parsing and configurable routing rules for developer inquiries.",
+      "liveDemo": true,
+      "github": "https://github.com/DeepanGit6"
+    }
+  ],
+  "certifications": [
+    "Certified Full Stack / MERN Path",
+    "Database Modeling & OOP Java Credential",
+    "Academic Engineering Milestone"
+  ],
+  "careerFocus": "Full Stack Software Engineering, High-Throughput RESTful APIs, System Design, Scalable React Web Apps"
+}
