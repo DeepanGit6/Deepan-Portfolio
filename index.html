@@ -38,8 +38,8 @@
     <div class="max-w-7xl mx-auto px-6 h-18 py-3.5 flex items-center justify-between">
       <!-- Brand -->
       <a href="#hero" class="flex items-center gap-3 text-decoration-none group">
-        <div class="brand-mark w-10 h-10 rounded-xl flex items-center justify-center font-mono font-black text-sm group-hover:scale-105 transition-transform">
-          DA
+        <div class="brand-mark w-10 h-10 rounded-xl flex items-center justify-center group-hover:scale-105 transition-transform">
+          <img src="assets/logo.jpg" alt="Deepan A logo">
         </div>
         <span class="font-extrabold text-sm tracking-wider text-white">DEEPAN A</span>
       </a>
@@ -730,11 +730,6 @@
         </button>
       </div>
 
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-6 text-xs font-mono text-slate-400">
-        <span>✔ ATS Compliant Format</span>
-        <span>✔ JSON Resume Spec</span>
-        <span>✔ Verified Metrics</span>
-      </div>
     </div>
   </section>
 
@@ -799,17 +794,17 @@
 
           <div class="mb-4">
             <label class="block text-xs font-mono text-slate-300 uppercase mb-2">YOUR NAME</label>
-            <input id="contact-name" type="text" required placeholder="Deepan's Recruiter / Collaborator" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 font-sans transition-colors">
+            <input id="contact-name" name="name" type="text" maxlength="120" autocomplete="name" required placeholder="Deepan's Recruiter / Collaborator" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 font-sans transition-colors">
           </div>
 
           <div class="mb-4">
             <label class="block text-xs font-mono text-slate-300 uppercase mb-2">EMAIL ADDRESS</label>
-            <input id="contact-email" type="email" required placeholder="recruiter@company.com" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 font-sans transition-colors">
+            <input id="contact-email" name="email" type="email" maxlength="254" autocomplete="email" required placeholder="recruiter@company.com" class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 font-sans transition-colors">
           </div>
 
           <div class="mb-6">
             <label class="block text-xs font-mono text-slate-300 uppercase mb-2">MESSAGE</label>
-            <textarea id="contact-message" rows="4" required placeholder="Hi Deepan, we reviewed CURAQUEUE and would love to chat..." class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 font-sans transition-colors"></textarea>
+            <textarea id="contact-message" name="message" rows="4" maxlength="5000" required placeholder="Hi Deepan, we reviewed CURAQUEUE and would love to chat..." class="w-full px-4 py-3 rounded-xl bg-black/50 border border-white/15 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 font-sans transition-colors"></textarea>
           </div>
 
           <button type="submit" class="w-full btn-primary py-3.5 text-sm font-semibold">

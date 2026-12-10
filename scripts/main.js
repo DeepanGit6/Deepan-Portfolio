@@ -223,7 +223,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 9. Contact Form Controller with Live Validation & Toast
   const contactForm = document.getElementById('contact-form');
   if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const nameInput = document.getElementById('contact-name');
       const emailInput = document.getElementById('contact-email');
@@ -235,7 +235,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      if (!emailInput.value.includes('@') || !emailInput.value.includes('.')) {
+      if (!emailInput.validity.valid) {
         showToast('Please provide a valid email address.', 'error');
         return;
       }
@@ -244,17 +244,32 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.innerHTML = `<span>Transmitting Dispatch...</span>`;
       submitBtn.disabled = true;
 
-      setTimeout(() => {
+      try {
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: nameInput.value.trim(),
+            email: emailInput.value.trim(),
+            message: msgInput.value.trim()
+          })
+        });
+        const result = await response.json();
+        if (!response.ok) {
+          throw new Error(result.error || 'Unable to send your message.');
+        }
+
         submitBtn.innerHTML = `<span>Dispatched Successfully ✓</span>`;
         if (window.soundEngine) window.soundEngine.playChime('success');
-        showToast(`Thank you, ${escapeHtml(nameInput.value)}! Your dispatch has been transmitted to deepandeepan52594@gmail.com.`, 'success');
+        showToast(`Thank you, ${escapeHtml(nameInput.value)}! Your message has been sent.`, 'success');
         contactForm.reset();
-
-        setTimeout(() => {
-          submitBtn.innerHTML = originalBtnText;
-          submitBtn.disabled = false;
-        }, 3000);
-      }, 1100);
+      } catch (error) {
+        console.error('Contact form submission failed:', error);
+        showToast(error.message || 'Unable to send your message. Please try again.', 'error');
+      } finally {
+        submitBtn.innerHTML = originalBtnText;
+        submitBtn.disabled = false;
+      }
     });
   }
 

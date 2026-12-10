@@ -52,7 +52,7 @@ Built strictly from Deepan's verified engineering credentials, metrics, and proj
 
 7. **Contact & Collaboration Section**:
    - Direct communication channels: Email (`deepandeepan52594@gmail.com` with 1-click clipboard copy), LinkedIn, GitHub.
-   - Glassmorphic direct message form with real-time field validation and animated dispatch.
+   - Glassmorphic direct message form with server-side validation and email delivery through Resend.
 
 8. **Performance Switch**:
    - **Performance Mode Toggle**: Switch between "Cinematic 3D" and "Eco Mode / Battery Saver" (optimized for mobile and low-spec devices).
@@ -66,13 +66,21 @@ Built strictly from Deepan's verified engineering credentials, metrics, and proj
 
 ## 🚀 How to Run Locally
 
-From the project folder, start the local development server with:
+Create a local environment file from the template, then add your Resend API key:
 
 ```bash
+cp .env.example .env
+# Edit .env and set RESEND_API_KEY
 npm run dev
 ```
 
-Open `http://127.0.0.1:8080` in your browser. The dev script uses Python 3's built-in static server, so no npm packages need to be installed. Press `Ctrl+C` in the terminal to stop it.
+Open `http://localhost:3000`. The Node server serves the site and handles `/api/contact`; no npm packages need to be installed. Press `Ctrl+C` to stop it.
+
+### Email delivery setup
+
+The contact form sends messages to `CONTACT_EMAIL` (defaults to `deepandeepan52594@gmail.com`) through the Resend API. Keep `RESEND_API_KEY` private; never put it in browser code or commit `.env`.
+
+For production, deploy this project as a Node.js web service (Node 22.9 or newer) and set `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, and `CONTACT_EMAIL` in the host's environment settings. The host should run `npm start` and provide its `PORT`. Configure `RESEND_FROM_EMAIL` with a sender address on a domain verified in Resend. Resend's `onboarding@resend.dev` sender is for testing and is restricted by Resend.
 
 ---
 
@@ -81,6 +89,7 @@ Open `http://127.0.0.1:8080` in your browser. The dev script uses Python 3's bui
 ```
 deepan-portfolio/
 ├── index.html                  # Semantic, accessible HTML5 structure with all sections
+├── server.js                   # Static site server and Resend-backed contact endpoint
 ├── styles/
 │   └── main.css                # Gold visual system, glassmorphism, cinematic scroll effects, 3D card tilt
 ├── scripts/

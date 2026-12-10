@@ -1071,10 +1071,17 @@ body {
 }
 
 .brand-mark {
-  color: #241a08;
-  background: linear-gradient(145deg, #fff4cf 0%, #d7b56d 44%, #8e6d32 100%);
-  border: 1px solid rgba(255, 242, 204, 0.45);
-  box-shadow: 0 8px 24px rgba(154, 119, 49, 0.28), inset 0 1px rgba(255, 255, 255, 0.65);
+  overflow: hidden;
+  background: #080806;
+}
+
+.brand-mark img {
+  width: 145%;
+  height: 145%;
+  max-width: none;
+  flex: none;
+  object-fit: cover;
+  transform: translateY(15%);
 }
 
 .hero-eyebrow {
